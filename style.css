@@ -1,0 +1,44 @@
+body {
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color: #f5f5f5;
+    color: #ff1010;
+    margin: 10px;
+}
+header {
+    background-color: #550404;
+    color: #f5f5f5;
+    padding: 30px;
+    text-align: center;
+}
+h1 {
+    font-size: 40px;
+    margin: 0;
+}
+main {
+    max-width: 850px;
+    margin: 25px auto;
+    padding: 0 15px;
+}
+section {
+    background-color: #ffffff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px
+}
+h2 {
+    color: #147410;
+    margin-top: 0;
+}
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 15px auto;
+    border-radius: 6px;
+}
+footer {
+    background-color: #550404;
+    color: #f5f5f5;
+    text-align: center;
+    padding: 5px;
+}
